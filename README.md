@@ -3,11 +3,9 @@
   <a href="https://badgedex.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&height=40&lines=Senior+Software+Engineer+%40+Rimsys;Building+Badgedex+%E2%80%94+badgedex.com;Rust+%C2%B7+Go+%C2%B7+Laravel+%C2%B7+TypeScript;Helping+products+get+to+market+faster" alt="Typing intro" /></a>
 </p>
 
-### 👋 About me
+I'm a software engineer in Dallas. By day I'm a Senior Software Engineer at [Rimsys](https://www.rimsys.io/). After hours I'm building [**Badgedex**](https://badgedex.com), an app where your profile is a collectible badge you can only swap with people you've actually met. It's built with Rust, Laravel, React, and Expo.
 
-- 💼 Senior Software Engineer at [Rimsys](https://www.rimsys.io/)
-- 🔭 Actively building [**Badgedex**](https://badgedex.com) with Rust, Laravel, React, and Expo
-- 🚀 More about me at [zaczajdel.com](https://zaczajdel.com)
+More about me at [zaczajdel.com](https://zaczajdel.com).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zac-Zajdel/Zac-Zajdel/master/toolkit/dark.svg" />
