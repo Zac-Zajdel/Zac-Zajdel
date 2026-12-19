@@ -10,16 +10,13 @@
 
 ### 👋 About me
 
-- 💼 Senior Software Engineer at [Rimsys](https://www.rimsys.io/), helping billion-dollar companies get products to market faster
+- 💼 Senior Software Engineer at [Rimsys](https://www.rimsys.io/)
 - 🔭 Actively building [**Badgedex**](https://badgedex.com) with Rust, Laravel, React, and Expo
 - 🚀 More about me at [zaczajdel.com](https://zaczajdel.com)
-- 📫 Reach me at **zaczajdel213@gmail.com**
 
-### 🛠️ Toolkit
-
-<table align="center">
+<table width="100%">
   <tr>
-    <td align="center" width="120"><b>Frontend</b></td>
+    <td align="center" width="15%"><b>Frontend</b></td>
     <td><img src="https://skills.syvixor.com/api/icons?perline=15&i=tanstack,nextjs,reactjs,nuxtjs,vuejs,typescript,shadcnui,tailwindcss" alt="Frontend" /></td>
   </tr>
   <tr>
@@ -36,7 +33,10 @@
   </tr>
 </table>
 
-### 📊 GitHub
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zac-Zajdel/Zac-Zajdel/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Zac-Zajdel/Zac-Zajdel/output/github-snake.svg" width="100%" alt="Contribution snake" />
+</picture>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Zac-Zajdel&theme=github-dark-blue&hide_border=true&background=00000000&ring=1F6FEB&fire=00D4FF&currStreakLabel=38BDF8&currStreakNum=38BDF8&sideNums=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub streak" />
