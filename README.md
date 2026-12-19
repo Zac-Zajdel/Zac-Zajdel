@@ -2,7 +2,7 @@
 
 I'm a Senior Software Engineer at [Rimsys](https://www.rimsys.io/) helping billion dollar companies get products to market faster!
 
-🔭 I’m actively working on [Feat Sync](https://github.com/Zac-Zajdel/feat-sync)
+🔭 I’m actively working on [Badgedex](https://badgedex.com)
 
 🚀 Check out my [website](https://zaczajdel.com)
 
@@ -18,7 +18,7 @@ Frontend Toolkit
 
 Backend Toolkit
 
-[![Skills](https://skills.syvixor.com/api/icons?perline=15&i=laravel,php,hono,expressjs,nodejs,fastapi,upstash,resend)](https://www.zaczajdel.com)
+[![Skills](https://skills.syvixor.com/api/icons?perline=15&i=laravel,rust,go,php,hono,nodejs)](https://www.zaczajdel.com)
 
 ---
 
@@ -30,7 +30,7 @@ Database Toolkit
 
 DevOps Toolkit
 
-[![Skills](https://skills.syvixor.com/api/icons?perline=15&i=amazonwebservices,cloudflare,vercel,railway)](https://www.zaczajdel.com)
+[![Skills](https://skills.syvixor.com/api/icons?perline=15&i=amazonwebservices,cloudflare,vercel)](https://www.zaczajdel.com)
 
 ---
 
